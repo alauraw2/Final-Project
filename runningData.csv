@@ -1,0 +1,48 @@
+Name,Day,Pace per mile,Miles Ran Per Day
+Person 1,Monday ,8:51:00,3.1
+,Tuesday ,7:43:02,2
+,Wednesday,0:00:00,0
+,Thursday,12:43:45,6
+,Friday,9:30:02,4
+,Saturday,13:34:01,8
+,Sunday,0:00:00,0
+Person 2,Day,Pace per mile,Miles Ran Per Day
+,Monday ,0:00:00,0
+,Tuesday ,12:13:45,4
+,Wednesday,11:30:03,3
+,Thursday,11:56:43,3.1
+,Friday,0:00:00,0
+,Saturday,14:23:00,7
+,Sunday,0:00:00,0
+,Day,Pace per mile,Miles Ran Per Day
+Person 3,Monday ,8:23:34,3
+,Tuesday ,8:30:43,3
+,Wednesday,9:03:56,5
+,Thursday,0:00:00,
+,Friday,0:00:00,
+,Saturday,8:45:34,4
+,Sunday,9:45:36,5
+,Day,Pace per mile,Miles Ran Per Day
+Person 4,Monday ,7:23:54,5
+,Tuesday ,0:00:00,0
+,Wednesday,7:30:56,5
+,Thursday,0:00:00,0
+,Friday,8:24:43,9
+,Saturday,8:10:43,8
+,Sunday,7:45:54,5
+,Day,Pace per mile,Miles Ran Per Day
+Person 5,Monday ,0:00:00,0
+,Tuesday ,9:23:22,4
+,Wednesday,10:30:40,5
+,Thursday,9:45:32,3
+,Friday,0:00:00,0
+,Saturday,12:02:34,7
+,Sunday,0:00:00,0
+,Day,Pace per mile,Miles Ran Per Day
+Person 6,Monday ,13:23:34,4
+,Tuesday ,12:34:54,3
+,Wednesday,11:52:02,3
+,Thursday,0:00:00,0
+,Friday,11:32:34,3
+,Saturday,12:20:32,3
+,Sunday,0:00:00,0
