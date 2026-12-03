@@ -1,1 +1,25 @@
-import file_runningData.csv
+import numpy
+
+person1d= {8.51:3.1, 7.43:2, 0:0, 12.43:6, 9.3:4, 13.34:8, 0:0}
+print(type(person1d)) #tested to make sure it saved person one as a dictionary
+
+person1miles= [int(3),int(2),int(0),int(6),int(4),int(8),int(0)]
+person1pace= [float(8.51),float(7.43),float(0), float(12.43), float(9.3), float(13.3), float(0)]
+person2miles= [int(0),int(4),int(3),int(3),int(0),int(7),int(0)]
+person2pace= [float(0),float(12.13),float(11.3), float(11.56), float(0), float(14.23), float(0)]
+person3miles= [int(3),int(3),int(5),int(0),int(0),int(4),int(5)]
+person3pace= [float(8.23),float(8.30),float(9.03),float(0),float(0),float(8.45), float(9.45)]
+person4miles= [int(5),int(0),int(5),int(0),int(9),int(8),int(5)]
+person4pace= [float(7.23),float(0),float(7.30),float(0),float(8.24),float(8.10),float(7.45)]
+person5miles= [int(0),int(4),int(5),int(3),int(0),int(7),int(0)]
+person5pace= [float(9.23),float(10.3),float(9.45),float(0),float(12.2),float(0)]
+person6miles= [int(4),int(3),int(3),int(0),int(3),int(3),int(0)]
+person6pace= [float(13.23),float(12.34),float(11.52),float(0),float(11.32),float(12.20),float(0)]
+print(type(person1pace))
+print(type(person1miles))
+print(person1miles)
+print(person1pace) #tested to make sure numbers were converted to floats and ints
+
+def avgmiles():
+    p1avgmiles= numpy.mean(person1miles)
+
