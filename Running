@@ -69,7 +69,7 @@ def rankpace():
     ]
     results.sort()
     for person in results:
-        print(person[1], "averages", person[0])
+        print(person[1], "averages", person[0]) #using indexing to rank each persons avg pace
 
     print(results[0][1], "has the fastest average pace")
 rankpace()
