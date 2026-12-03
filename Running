@@ -3,6 +3,7 @@ import math
 
 person1d= {8.51:3.1, 7.43:2, 0:0, 12.43:6, 9.3:4, 13.34:8, 0:0}
 print(type(person1d)) #tested to make sure it saved person one as a dictionary
+#decided not to use a dictionary because i wasnt 100% sure how to disagregate data from a dictionary
 
 person1miles= [int(3),int(2),int(0),int(6),int(4),int(8),int(0)]
 person1pace= [float(8.51),float(7.43),float(0), float(12.43), float(9.3), float(13.3), float(0)]
@@ -51,9 +52,24 @@ def rankmiles():
         [avgmiles(person6miles), " Person 6"]
     ]
     results.sort(reverse=True)
-
     for person in results: 
         print(person[1], "averages", person[0], "miles")
 
     print(results[0][1], "averages the most miles")
 rankmiles()
+
+def rankpace():
+    results = [
+        [avgpace(person1pace), "Person 1"],
+        [avgpace(person2pace), "Person 2"],
+        [avgpace(person3pace), "Person 3"],
+        [avgpace(person4pace), "Person 4"],
+        [avgpace(person5pace), "Person 5"],
+        [avgpace(person6pace), "Person 6"]
+    ]
+    results.sort()
+    for person in results:
+        print(person[1], "averages", person[0])
+
+    print(results[0][1], "has the fastest average pace")
+rankpace()
