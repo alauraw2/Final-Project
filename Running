@@ -1,4 +1,5 @@
 import numpy
+import math
 
 person1d= {8.51:3.1, 7.43:2, 0:0, 12.43:6, 9.3:4, 13.34:8, 0:0}
 print(type(person1d)) #tested to make sure it saved person one as a dictionary
@@ -20,6 +21,22 @@ print(type(person1miles))
 print(person1miles)
 print(person1pace) #tested to make sure numbers were converted to floats and ints
 
-def avgmiles():
-    p1avgmiles= numpy.mean(person1miles)
+def avgmiles(miles):
+    average= sum(miles) / len(miles)
+    return round(average, 2) 
+print("person 1's average mileage is",avgmiles(person1miles))
+print("person 2's average mileage is",avgmiles(person2miles))
+print("person 3's average mileage is",avgmiles(person3miles))
+print("person 4's average mileage is",avgmiles(person4miles))
+print("person 5's average mileage is",avgmiles(person5miles))
+print("person 6's average mileage is",avgmiles(person6miles))
 
+def avgpace(pace): 
+    averagepace= sum(pace) / len(pace)
+    return round(averagepace, 2)
+print("person 1's average pace is", avgpace(person1pace, "per mile"))
+print("person 2's average pace is", avgpace(person2pace, "per mile"))
+print("person 3's average pace is", avgpace(person3pace, "per mile"))
+print("person 4's average pace is", avgpace(person4pace), "per mile")
+print("person 5's average pace is", avgpace(person5pace, "per mile"))
+print("person 6's average pace is", avgpace(person6pace, "per mile"))
