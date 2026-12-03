@@ -34,9 +34,26 @@ print("person 6's average mileage is",avgmiles(person6miles))
 def avgpace(pace): 
     averagepace= sum(pace) / len(pace)
     return round(averagepace, 2)
-print("person 1's average pace is", avgpace(person1pace, "per mile"))
-print("person 2's average pace is", avgpace(person2pace, "per mile"))
-print("person 3's average pace is", avgpace(person3pace, "per mile"))
+print("person 1's average pace is", avgpace(person1pace), "per mile")
+print("person 2's average pace is", avgpace(person2pace), "per mile")
+print("person 3's average pace is", avgpace(person3pace), "per mile")
 print("person 4's average pace is", avgpace(person4pace), "per mile")
-print("person 5's average pace is", avgpace(person5pace, "per mile"))
-print("person 6's average pace is", avgpace(person6pace, "per mile"))
+print("person 5's average pace is", avgpace(person5pace), "per mile")
+print("person 6's average pace is", avgpace(person6pace), "per mile")
+
+def rankmiles(): 
+    results= [ 
+        [avgmiles(person1miles), "Person 1"],
+        [avgmiles(person2miles), "Person 2"], 
+        [avgmiles(person3miles), "person 3"],
+        [avgmiles(person4miles), "person 4"],
+        [avgmiles(person5miles), "Person 5"],
+        [avgmiles(person6miles), " Person 6"]
+    ]
+    results.sort(reverse=True)
+
+    for person in results: 
+        print(person[1], "averages", person[0], "miles")
+
+    print(results[0][1], "averages the most miles")
+rankmiles()
